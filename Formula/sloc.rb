@@ -1,28 +1,28 @@
 class Sloc < Formula
   desc "Count code, comment and blank lines across 78 languages"
   homepage "https://github.com/coldhighsun/Sloc"
-  version "4.3.0"
+  version "4.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/coldhighsun/Sloc/releases/download/v#{version}/sloc-#{version}-osx-arm64.zip"
-      sha256 "8263fc7426bcda4cf79a82d38c3b453ad698dc4ecd5def069c49c5f38f25eba1"
+      sha256 "65320a7de0d204187af363ad94a630288dc768075b1ae2f08d78465f61775d5e"
     end
     on_intel do
       url "https://github.com/coldhighsun/Sloc/releases/download/v#{version}/sloc-#{version}-osx-x64.zip"
-      sha256 "01dca0f672f9bdc06f22b52760a649742cd981d0b76f939d54d674a1da073ab4"
+      sha256 "f921cb1063b1cec1ab8f53657a3138537a8f8ebe4cea069b9990a2837e2d5b5e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/coldhighsun/Sloc/releases/download/v#{version}/sloc-#{version}-linux-arm64.zip"
-      sha256 "59095ac6878ac11dec5258e0a155e6f5c787697fd8c071f63a669d5946c11c35"
+      sha256 "b08e5febeea39a9f7d3688f3bdaf531e970c353df4a399d7aef3753b8c680780"
     end
     on_intel do
       url "https://github.com/coldhighsun/Sloc/releases/download/v#{version}/sloc-#{version}-linux-x64.zip"
-      sha256 "209feb37131186fec87de3343b94720d941fff7214500fc7bb1cd48cee088ca2"
+      sha256 "18385406756f30c720174067e75d5ad112f9046128ad1b78ee0ffdb2f7b0575c"
     end
   end
 

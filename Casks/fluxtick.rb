@@ -1,6 +1,6 @@
 cask "fluxtick" do
-  version "0.5.0"
-  sha256 "809d9c512be896144abe37f1643318a2d84c6e6d657b0cb1c274c552506d0320"
+  version "0.6.0"
+  sha256 "9dd49f8a2cd3c9f2b96a59503050c210ac0dd4397dc107dad85754c94f0a894f"
 
   url "https://github.com/coldhighsun/FluxTick/releases/download/v#{version}/FluxTick-v#{version}-osx-arm64.dmg"
   name "FluxTick"

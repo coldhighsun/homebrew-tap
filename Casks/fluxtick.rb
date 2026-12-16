@@ -13,14 +13,14 @@ cask "fluxtick" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "FluxTick.app"
 
   # The app is only signed ad hoc, so drop the quarantine flag that would make Gatekeeper block it.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/FluxTick.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/FluxTick.app"]
   end
 
   zap trash: "~/.config/FluxTick"
